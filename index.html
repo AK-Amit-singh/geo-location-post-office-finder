@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Know Your Location</title>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <div class="container">
+
+    <!-- Initial Screen -->
+    <div id="welcome-section">
+
+      <div class="welcome-image">
+        <div class="circle">
+          📍
+        </div>
+      </div>
+
+      <div class="welcome-content">
+        <h1>Know Your Location</h1>
+
+        <p>
+          Get information about your location,
+          timezone and nearby post offices.
+        </p>
+
+        <button id="get-started-btn">
+          Get Started
+        </button>
+
+        <p id="error" class="error"></p>
+      </div>
+
+    </div>
+
+
+    <!-- Main Information -->
+    <div id="info-section" class="hidden">
+
+      <header class="top-header">
+        <h2>Know Your Location</h2>
+
+        <p id="ip-address"></p>
+      </header>
+
+
+      <!-- User Information -->
+      <section class="user-section">
+
+        <h2>Your Current Location</h2>
+
+        <div class="location-info">
+
+          <div>
+            <p>
+              <strong>City:</strong>
+              <span id="city"></span>
+            </p>
+
+            <p>
+              <strong>Region:</strong>
+              <span id="region"></span>
+            </p>
+
+            <p>
+              <strong>Country:</strong>
+              <span id="country"></span>
+            </p>
+
+            <p>
+              <strong>Postal Code:</strong>
+              <span id="postal"></span>
+            </p>
+          </div>
+
+          <div>
+            <p>
+              <strong>Latitude:</strong>
+              <span id="latitude"></span>
+            </p>
+
+            <p>
+              <strong>Longitude:</strong>
+              <span id="longitude"></span>
+            </p>
+
+            <p>
+              <strong>Organization:</strong>
+              <span id="organization"></span>
+            </p>
+          </div>
+
+        </div>
+
+      </section>
+
+
+      <!-- Google Map -->
+      <section class="map-section">
+
+        <iframe
+          id="map"
+          src=""
+          loading="lazy"
+          allowfullscreen>
+        </iframe>
+
+      </section>
+
+
+      <!-- Time -->
+      <section class="time-section">
+
+        <h2>More Information About You</h2>
+
+        <div class="time-box">
+
+          <p>
+            <strong>Time Zone:</strong>
+            <span id="timezone"></span>
+          </p>
+
+          <p>
+            <strong>Current Time:</strong>
+            <span id="current-time"></span>
+          </p>
+
+        </div>
+
+      </section>
+
+
+      <!-- Post Offices -->
+      <section class="post-section">
+
+        <h2>Post Offices Near You</h2>
+
+        <input
+          type="text"
+          id="search"
+          placeholder="Search by name..."
+        />
+
+        <p id="post-error" class="error"></p>
+
+        <div id="post-offices"></div>
+
+      </section>
+
+    </div>
+
+  </div>
+
+
+  <script src="script.js"></script>
+
+</body>
+</html>
